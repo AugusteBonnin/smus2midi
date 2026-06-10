@@ -30,3 +30,11 @@
 *.exe
 *.out
 *.app
+/smus2midi
+
+# Visual Studio artifacts
+.vs/
+Debug/
+Release/
+x64/
+*.user
